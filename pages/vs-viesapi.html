@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VeriCorp API vs viesapi.eu — VAT Validation & Company Data Comparison</title>
+<meta name="description" content="Compare VeriCorp API and viesapi.eu side by side. VeriCorp offers 28 countries, 8 enriched sources, UK Companies House, batch API, and a free tier on RapidAPI.">
+<meta property="og:title" content="VeriCorp API vs viesapi.eu — Feature Comparison">
+<meta property="og:description" content="viesapi.eu wraps VIES data in a paid API with limited batch support. VeriCorp delivers richer data across 28 countries with a free tier.">
+<meta property="og:type" content="website">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#fff;--fg:#111;--muted:#666;--card:#f9fafb;--border:#e5e7eb;--accent:#10b981;--yes:#10b981;--no:#ef4444;--tbg:#fff;--stripe:#f9fafb}
+@media(prefers-color-scheme:dark){:root{--bg:#0f172a;--fg:#f1f5f9;--muted:#94a3b8;--card:#1e293b;--border:#334155;--tbg:#1e293b;--stripe:#0f172a}}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+.container{max-width:760px;margin:0 auto;padding:2.5rem 1.5rem}
+.back{color:var(--muted);text-decoration:none;font-size:.9rem;display:inline-block;margin-bottom:1.5rem}
+.back:hover{color:var(--accent)}
+h1{font-size:1.75rem;margin-bottom:.5rem}
+.subtitle{color:var(--muted);margin-bottom:2rem;font-size:1rem}
+.accent{color:var(--accent)}
+table{width:100%;border-collapse:collapse;margin-bottom:2rem;font-size:.95rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--border)}
+th{font-weight:600;background:var(--card)}
+thead th:first-child{border-radius:8px 0 0 0}
+thead th:last-child{border-radius:0 8px 0 0}
+tr:nth-child(even){background:var(--stripe)}
+td:first-child{color:var(--muted);font-size:.9rem}
+.y{color:var(--yes);font-weight:600}
+.n{color:var(--no);font-weight:600}
+.cta{display:inline-block;background:var(--accent);color:#fff;padding:.75rem 1.75rem;border-radius:8px;text-decoration:none;font-weight:600;font-size:1rem;transition:opacity .2s}
+.cta:hover{opacity:.85}
+.cta-wrap{text-align:center;margin:2rem 0}
+@media(max-width:520px){th,td{padding:.5rem .6rem;font-size:.85rem}h1{font-size:1.4rem}}
+</style>
+</head>
+<body>
+<div class="container">
+  <a class="back" href="../index.html">&larr; All comparisons</a>
+  <h1><span class="accent">VeriCorp</span> vs viesapi.eu</h1>
+  <p class="subtitle">viesapi.eu provides VAT validation and VIES data through a paid API with limited batch support and EU-only coverage. VeriCorp covers 28 countries with enrichment from 8 sources, UK Companies House integration, and a free tier on RapidAPI.</p>
+
+  <table>
+    <thead><tr><th>Feature</th><th>VeriCorp API</th><th>viesapi.eu</th></tr></thead>
+    <tbody>
+      <tr><td>Countries</td><td class="y">28 countries</td><td class="n">EU only</td></tr>
+      <tr><td>Enriched Data</td><td class="y">8 sources</td><td class="n">None</td></tr>
+      <tr><td>VAT Validation</td><td class="y">VIES validated</td><td class="y">VIES validated</td></tr>
+      <tr><td>UK Companies House</td><td class="y">Directors + PSC</td><td class="n">No</td></tr>
+      <tr><td>Batch API</td><td class="y">Up to 10</td><td class="n">Limited</td></tr>
+      <tr><td>Caching</td><td class="y">30-day cache</td><td class="n">No</td></tr>
+      <tr><td>Free Tier</td><td class="y">Free on RapidAPI</td><td class="n">Paid only</td></tr>
+      <tr><td>Response Time</td><td class="y">&lt;200ms cached</td><td class="n">Variable</td></tr>
+    </tbody>
+  </table>
+
+  <div class="cta-wrap">
+    <a class="cta" href="https://rapidapi.com/vericorp/api/vericorp-api">Try VeriCorp API &rarr;</a>
+  </div>
+</div>
+</body>
+</html>

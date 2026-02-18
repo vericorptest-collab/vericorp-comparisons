@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VeriCorp API — How We Compare</title>
+<meta name="description" content="See how VeriCorp API compares to vatlayer, Abstract API, VIES, and viesapi.eu for European company data and VAT validation.">
+<meta property="og:title" content="VeriCorp API — How We Compare">
+<meta property="og:description" content="Side-by-side comparisons of VeriCorp API vs popular VAT and company data providers.">
+<meta property="og:type" content="website">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#fff;--fg:#111;--muted:#666;--card:#f9fafb;--border:#e5e7eb;--accent:#10b981}
+@media(prefers-color-scheme:dark){:root{--bg:#0f172a;--fg:#f1f5f9;--muted:#94a3b8;--card:#1e293b;--border:#334155}}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+.container{max-width:720px;margin:0 auto;padding:3rem 1.5rem}
+h1{font-size:2rem;margin-bottom:.5rem}
+.subtitle{color:var(--muted);font-size:1.1rem;margin-bottom:2.5rem}
+.accent{color:var(--accent)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.card{display:block;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1.5rem;text-decoration:none;color:var(--fg);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card h2{font-size:1.1rem;margin-bottom:.35rem}
+.card p{color:var(--muted);font-size:.9rem}
+.arrow{color:var(--accent);font-weight:600;margin-top:.75rem;display:inline-block}
+footer{margin-top:3rem;text-align:center;color:var(--muted);font-size:.85rem}
+footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1><span class="accent">VeriCorp API</span> — How We Compare</h1>
+  <p class="subtitle">Side-by-side feature comparisons with the most popular VAT validation and company data APIs.</p>
+
+  <div class="grid">
+    <a class="card" href="pages/vs-vatlayer.html">
+      <h2>VeriCorp vs vatlayer</h2>
+      <p>vatlayer offers basic VAT validation. See what you're missing without enriched data, UK coverage, and batch support.</p>
+      <span class="arrow">Compare &rarr;</span>
+    </a>
+    <a class="card" href="pages/vs-abstractapi.html">
+      <h2>VeriCorp vs Abstract API</h2>
+      <p>Abstract API provides VAT checks with limited enrichment. See how VeriCorp delivers deeper company intelligence.</p>
+      <span class="arrow">Compare &rarr;</span>
+    </a>
+    <a class="card" href="pages/vs-vies.html">
+      <h2>VeriCorp vs VIES</h2>
+      <p>The EU's free VIES service validates VAT numbers but suffers from downtime and zero enrichment.</p>
+      <span class="arrow">Compare &rarr;</span>
+    </a>
+    <a class="card" href="pages/vs-viesapi.html">
+      <h2>VeriCorp vs viesapi.eu</h2>
+      <p>viesapi.eu wraps VIES data in a paid API. Compare it to VeriCorp's richer, faster alternative.</p>
+      <span class="arrow">Compare &rarr;</span>
+    </a>
+  </div>
+
+  <footer>
+    <p><a href="https://rapidapi.com/vericorp/api/vericorp-api">Try VeriCorp API on RapidAPI</a></p>
+  </footer>
+</div>
+</body>
+</html>
